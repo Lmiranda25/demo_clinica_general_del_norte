@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7AC143"/>
+      <stop offset="1" stop-color="#4E9B2E"/>
+    </linearGradient>
+    <linearGradient id="b" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#29ABE2"/>
+      <stop offset="1" stop-color="#1C75BC"/>
+    </linearGradient>
+    <linearGradient id="d" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1C75BC"/>
+      <stop offset="1" stop-color="#29ABE2"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="26" fill="#F1F6FB"/>
+  <g transform="translate(16 14)">
+    <rect x="34" y="0" width="30" height="34" rx="6" fill="url(#g)"/>
+    <path d="M2 34 h62 a7 7 0 0 1 7 7 v22 a7 7 0 0 1 -7 7 H32 a30 30 0 0 1 -30 -30 V41 a7 7 0 0 1 7 -7 Z" fill="url(#g)"/>
+    <path d="M48 34 h46 a7 7 0 0 1 7 7 v22 a7 7 0 0 1 -7 7 H48 Z" fill="url(#b)"/>
+    <path d="M34 70 h30 v28 a5 5 0 0 1 -5 5 H39 a5 5 0 0 1 -5 -5 Z" fill="url(#d)"/>
+  </g>
+</svg>
